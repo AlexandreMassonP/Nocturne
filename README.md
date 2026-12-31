@@ -20,6 +20,7 @@ Le jeu les cherche tout seul à chaque lancement. Quand une nouvelle version arr
 
 ## Bon à savoir
 
+- **La première partie** vous guide pas à pas jusqu'à la fin du premier tour, puis vous laisse la main. On peut passer cette aide à tout moment.
 - **Vos parties** sont dans le dossier `Sauvegardes`, à côté du jeu. Copiez tout le dossier pour jouer ailleurs.
 - **L'image** : avec une vraie carte graphique, la ville s'affiche en 3D. Le bouton « Image », sur l'accueil, règle la qualité.
 - **ZQSD** ou les flèches déplacent la vue, la molette zoome. **F11** passe du plein écran à la fenêtre, **F1** ouvre l'aide, **K** coupe le son.
